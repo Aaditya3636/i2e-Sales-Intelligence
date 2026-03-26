@@ -1,0 +1,57 @@
+[
+  {
+    "id": "c1",
+    "name": "Acme Corp",
+    "industry": "Manufacturing",
+    "size": "500-1000",
+    "hiringTrend": "positive",
+    "techStack": ["Azure", "React", "Node.js"],
+    "sentiment": "positive",
+    "i2eServiceFitFlags": ["Cloud Migration", "Custom Dev"],
+    "status": "To Be Verified"
+  },
+  {
+    "id": "c2",
+    "name": "GlobalTech Solutions",
+    "industry": "Software",
+    "size": "10000+",
+    "hiringTrend": "neutral",
+    "techStack": ["AWS", "Java", "Angular"],
+    "sentiment": "neutral",
+    "i2eServiceFitFlags": ["Staff Augmentation"],
+    "status": "Under Verification"
+  },
+  {
+    "id": "c3",
+    "name": "HealthPlus",
+    "industry": "Healthcare",
+    "size": "200-500",
+    "hiringTrend": "positive",
+    "techStack": ["Azure", "Python", "React"],
+    "sentiment": "positive",
+    "i2eServiceFitFlags": ["Data Analytics"],
+    "status": "Verified"
+  },
+  {
+    "id": "c4",
+    "name": "FinServe Group",
+    "industry": "Finance",
+    "size": "1000-5000",
+    "hiringTrend": "negative",
+    "techStack": ["On-prem", "C#", ".NET"],
+    "sentiment": "negative",
+    "i2eServiceFitFlags": ["Digital Transformation"],
+    "status": "To Be Verified"
+  },
+  {
+    "id": "c5",
+    "name": "RetailGiant",
+    "industry": "Retail",
+    "size": "5000-10000",
+    "hiringTrend": "positive",
+    "techStack": ["GCP", "Vue.js", "Ruby"],
+    "sentiment": "neutral",
+    "i2eServiceFitFlags": ["E-commerce", "AI"],
+    "status": "To Be Verified"
+  }
+]

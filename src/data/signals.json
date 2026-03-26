@@ -1,0 +1,7 @@
+[
+  { "companyId": "c1", "hiring": "Adding 50+ roles in Engineering", "tech": "Recent migration to Azure cloud", "funding": "Series C $50M", "newsSentiment": "High" },
+  { "companyId": "c2", "hiring": "Slight slowdown, key roles open", "tech": "Evaluating AI vendors", "funding": "Public", "newsSentiment": "Neutral" },
+  { "companyId": "c3", "hiring": "Aggressive hiring in Data Science", "tech": "Expanding Azure footprint", "funding": "Series B $20M", "newsSentiment": "Very High" },
+  { "companyId": "c4", "hiring": "Hiring freeze", "tech": "Legacy transformation planned", "funding": "Private Equity", "newsSentiment": "Low" },
+  { "companyId": "c5", "hiring": "Steady growth", "tech": "Modernizing e-commerce stack", "funding": "Public", "newsSentiment": "High" }
+]

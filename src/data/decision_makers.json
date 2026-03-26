@@ -1,0 +1,9 @@
+[
+  { "id": "dm1", "companyId": "c1", "name": "Alice Smith", "title": "CEO", "seniorityLevel": "C-Level" },
+  { "id": "dm2", "companyId": "c1", "name": "Bob Jones", "title": "VP of Engineering", "seniorityLevel": "VP" },
+  { "id": "dm3", "companyId": "c2", "name": "Charlie Brown", "title": "Director of IT", "seniorityLevel": "Director" },
+  { "id": "dm4", "companyId": "c2", "name": "Diana Prince", "title": "CTO", "seniorityLevel": "C-Level" },
+  { "id": "dm5", "companyId": "c3", "name": "Evan Wright", "title": "Head of Data", "seniorityLevel": "Director" },
+  { "id": "dm6", "companyId": "c4", "name": "Fiona Gallagher", "title": "CFO", "seniorityLevel": "C-Level" },
+  { "id": "dm7", "companyId": "c5", "name": "George Bailey", "title": "VP of Operations", "seniorityLevel": "VP" }
+]
